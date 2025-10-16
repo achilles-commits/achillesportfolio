@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Grajalvo</title>
+    <meta property="og:title" content="Charles Grajalvo - Personal Portfolio">
+    <meta property="og:description" content="I'm a Cool, Coolangot.">
+    <meta property="og:image" content="https://grejalvo.vercel.app/res/charles.jpg">
+    <meta property="og:url" content="https://grejalvo.vercel.app">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="res/favicon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="background-canvas"></canvas>
+
+    <main class="card">
+        <div class="card-content">
+            <img src="res/charles.jpg" alt="Profile Picture" class="profile-pic">
+            <h1 class="name">CHARLES</h1>
+            <h2 class="name-last">GRAJALVO</h2>
+            <p class="subtitle" id="typing-subtitle"></p>
+
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+
+            <a href="portfolio.html" class="about-me-link">
+                <button class="about-button">[ I ABOUT ME I ]</button>
+            </a>
+
+            <div class="player">
+                <p id="song-title">Awaiting Signal...</p>
+                
+                <div class="player-controls">
+                    <i id="prev-button" class="fas fa-backward-step"></i>
+                    <i id="play-button" class="fas fa-play"></i>
+                    <i id="next-button" class="fas fa-forward-step"></i>
+                </div>
+                
+                <div class="volume-slider">
+                    <i class="fa-solid fa-volume-off"></i>
+                    <input type="range" id="volume-control" min="0" max="1" step="0.01" value="0.5">
+                    <i class="fa-solid fa-volume-high"></i>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <audio id="background-music"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
